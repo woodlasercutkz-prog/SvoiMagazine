@@ -1,0 +1,71 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">API и вебхуки</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Gradient Summary -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md tabular-nums">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">СТАТУС API</span>
+          <span class="font-display text-display-lg-mobile text-on-primary" data-design-text-token="display-lg-mobile">99.98%</span>
+        </div>
+        <div class="flex flex-col items-end gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">1 420 req</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">2FA активен</span>
+        </div>
+      </section>
+
+      <!-- API Key Card -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PRODUCTION KEY</span>
+        <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">sm_live_98a4f2c1••••7e3b</span>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" class="py-gutter-sm px-gutter-md rounded bg-secondary text-on-secondary font-label text-label-md" data-design-text-token="label-md">Копировать</button>
+          <button type="button" class="py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant text-error font-label text-label-md" data-design-text-token="label-md">Сбросить</button>
+        </div>
+      </section>
+
+      <!-- 2FA Endpoint Card -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">POST /v1/auth/2fa/generate</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Генерация 6-значного кода по WhatsApp-запросу активации профиля.
+        </p>
+        <button type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+          Тест 2FA-запроса
+        </button>
+      </section>
+
+      <!-- Request Log Card -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Журнал запросов</h2>
+        <div class="flex flex-col divide-y divide-outline-variant">
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">200 • /2fa/generate</span>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">42 мс</span>
+          </div>
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">200 • /v1/orders</span>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">68 мс</span>
+          </div>
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-error tabular-nums" data-design-text-token="mono-sm">401 • /v1/payouts</span>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19 мс</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>

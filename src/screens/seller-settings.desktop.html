@@ -1,0 +1,139 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs & Title -->
+      <div class="flex flex-col gap-gutter-sm">
+        <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+          <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+          <span>/</span>
+          <span class="text-on-surface" data-design-text-token="body-sm">Настройки и реквизиты</span>
+        </nav>
+        <h1 class="font-display text-display-lg text-on-surface" data-design-text-token="display-lg">Настройки магазина и реквизиты</h1>
+      </div>
+
+      <form class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Store Info & Bank Details (8 cols) -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+
+          <!-- Store Profile -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Профиль магазина</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="store-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Название на витрине</label>
+                <input id="store-name" type="text" value="ТехноДом Алматы" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="store-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">WhatsApp техподдержки</label>
+                <input id="store-phone" type="tel" value="+7 708 124 18 53" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="store-address" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Адрес склада отгрузки</label>
+                <input id="store-address" type="text" value="г. Алматы, ул. Тимирязева, 42" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="store-hours" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">График работы</label>
+                <input id="store-hours" type="text" value="Ежедневно, 09:00 – 21:00" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+            </div>
+          </section>
+
+          <!-- Legal & Bank Details -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Юридические и банковские реквизиты</h2>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Проверено</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="legal-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Юридическое лицо</label>
+                <input id="legal-name" type="text" value="ТОО «ТехноДом Алматы»" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="legal-bin" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">БИН / ИИН</label>
+                <input id="legal-bin" type="text" value="180540021948" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="bank-iban" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Расчётный счёт (ИИК)</label>
+                <input id="bank-iban" type="text" value="KZ846017131000049201" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="bank-bic" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">БИК и банк</label>
+                <input id="bank-bic" type="text" value="HSBKKZKX • АО «Народный Банк»" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Column: Operational Toggles & Save (4 cols) -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Параметры работы</h2>
+
+            <div class="flex flex-col gap-gutter-md">
+              <label class="flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Приём рассрочки 0-0-12 / 0-0-24</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Отгрузка через Постамат</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">2FA-активация (Продавец + Разработчик)</span>
+              </label>
+            </div>
+
+            <button type="submit" class="w-full py-gutter-md px-gutter-xl rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+              Сохранить настройки
+            </button>
+          </div>
+        </aside>
+
+      </form>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

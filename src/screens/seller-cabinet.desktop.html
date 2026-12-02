@@ -1,0 +1,211 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#storefront" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">Перейти на витрину</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Gradient KPI Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ВЫРУЧКА ЗА СЕГОДНЯ</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">1 289 980 ₸</h1>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">+18% к прошлой неделе</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">АКТИВНЫЕ ЗАКАЗЫ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">14</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">4 новых • 6 к выдаче в Постамат</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ЗАПРОСЫ НА 2FA-АКТИВАЦИЮ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">3</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Ожидают 6-значный код</span>
+        </div>
+      </section>
+
+      <!-- 2FA Code Generator & Incoming Activation Requests -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: 2FA Generator -->
+        <div class="lg:col-span-7 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Генерация 6-значного кода 2FA</h2>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Совместная 2FA-проверка продавца и разработчика для активации профиля покупателя</span>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">2FA Активна</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="seller-buyer-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Номер покупателя</label>
+            <div class="flex items-center gap-gutter-md">
+              <input id="seller-buyer-phone" type="tel" value="+7 (708) 124-18-53" class="flex-1 min-w-0 rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              <button id="gen-2fa-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change shrink-0" data-design-text-token="label-lg">
+                Сгенерировать код
+              </button>
+            </div>
+          </div>
+
+          <!-- Generated 6-digit Code Display -->
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">СГЕНЕРИРОВАННЫЙ КОД 2FA</span>
+              <span id="generated-2fa-code" class="font-display text-display-lg text-on-surface tracking-widest tabular-nums" data-design-text-token="display-lg">482 915</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Действителен 04:58 • Подпись: Продавец + Разработчик</span>
+            </div>
+            <button type="button" class="px-gutter-lg py-gutter-sm rounded border border-outline bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change shrink-0" data-design-text-token="label-lg">
+              Отправить на номер
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Incoming WhatsApp Activation Queue -->
+        <div class="lg:col-span-5 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Заявки на активацию</h3>
+            <span class="font-label text-label-md text-secondary tabular-nums" data-design-text-token="label-md">3 в очереди</span>
+          </div>
+
+          <div class="divide-y divide-outline-variant">
+            <div class="py-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">+7 (708) 124-18-53</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Новый</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                «Прошу активировать мой профиль в приложении! Мой номер 7708 124 18 53.»
+              </p>
+            </div>
+
+            <div class="py-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">+7 (701) 552-90-14</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Код 2FA выдан</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                «Прошу активировать мой профиль в приложении! Мой номер 7701 552 90 14.»
+              </p>
+            </div>
+
+            <div class="py-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">+7 (777) 310-44-29</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активирован</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                «Прошу активировать мой профиль в приложении! Мой номер 7777 310 44 29.»
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Orders List -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden">
+        <div class="p-gutter-xl border-b border-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Список заказов</h2>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (14)</button>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Новые (4)</button>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">В Постамат (6)</button>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Выданы (4)</button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-surface-container-low border-b border-outline-variant">
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Заказ</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Товар</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Покупатель</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Оплата</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Сумма</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant text-right" data-design-text-token="label-md">Статус</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant tabular-nums">
+              <tr>
+                <td class="px-gutter-xl py-gutter-md font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">SM-849201</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-10 h-10 rounded object-cover border border-outline-variant shrink-0">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple iPhone 15 Pro 256 ГБ</span>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Айдар Н. • +7 708 124 18 53</td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Рассрочка 0-0-12</td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">649 990 ₸</td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Новый</span>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">SM-849188</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-10 h-10 rounded object-cover border border-outline-variant shrink-0">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Мадина К. • +7 701 552 90 14</td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Картой онлайн</td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">239 900 ₸</td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Готов к выдаче</span>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">SM-849154</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJWyygAVxsNbp4iIJpcJRYBgiLxIld27ema5S0XuHAyiIq70dbClhe9VvRB3xce4pMdWxORAxAUhVw5p-qkbq0-I5cc-7-nKNuqIIFCt9AANM6UVt1grK1detECj-BH77r4fee-artE5JfojY5Jap11HQdbwl8JewyFu1z1YSoRdwnoYONNEiJz0vc5BSQjT2-mQSHS0aeY9WderjTl0h5lH6B_PEav9lofQbIcjdteINEDIiv" alt="Apple MacBook Air 13 M3" class="w-10 h-10 rounded object-cover border border-outline-variant shrink-0">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple MacBook Air 13 M3</span>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Тимур Б. • +7 777 310 44 29</td>
+                <td class="px-gutter-xl py-gutter-md font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Рассрочка 0-0-24</td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">750 000 ₸</td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Выдан</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

@@ -1,0 +1,145 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Profile Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-7 h-7 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-title-md" data-design-text-token="title-md">С</span>
+        <h1 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Профиль и заказы</h1>
+      </div>
+      <button type="button" aria-label="Настройки профиля" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">
+        <span class="material-symbols-outlined text-title-md">settings</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- User Identity & Bonus Card -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-display text-headline-sm shrink-0" data-design-text-token="headline-sm">АН</div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Айдар Нурланов</span>
+            <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">+7 (777) 412-89-30 • Алматы</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-on-primary/20">
+          <div class="flex flex-col">
+            <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Бонусы</span>
+            <span class="font-headline text-headline-sm text-on-primary tabular-nums" data-design-text-token="headline-sm">12 450 ₸</span>
+          </div>
+          <div class="flex flex-col items-end">
+            <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Основная карта</span>
+            <span class="font-label text-label-lg text-on-primary tabular-nums" data-design-text-token="label-lg">•• 4812</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto">
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Заказы (3)</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">В пути (1)</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Избранное (7)</button>
+      </div>
+
+      <!-- Order 1 (Active - Ready for pickup) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-outline-variant">
+          <span class="font-mono text-mono-sm text-on-surface bg-surface-container px-gutter-sm py-gutter-xs rounded tabular-nums" data-design-text-token="mono-sm">№ SM-94821</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">В Постамате</span>
+        </header>
+
+        <div class="flex items-start gap-gutter-md">
+          <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 16 Pro 256Gb" class="w-16 h-16 object-contain rounded border border-outline-variant p-gutter-xs shrink-0">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Apple iPhone 16 Pro 256Gb титановый чёрный</h2>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Постамат: пр. Абая, 109</span>
+            <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">649 990 ₸</span>
+          </div>
+        </div>
+
+        <footer class="pt-gutter-sm border-t border-outline-variant">
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-lg">Получить код выдачи</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Order 2 (Delivered) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-outline-variant">
+          <span class="font-mono text-mono-sm text-on-surface bg-surface-container px-gutter-sm py-gutter-xs rounded tabular-nums" data-design-text-token="mono-sm">№ SM-91204</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-success" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+            <span>Доставлен</span>
+          </span>
+        </header>
+
+        <div class="flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-16 h-16 object-contain rounded border border-outline-variant p-gutter-xs shrink-0">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Фен Dyson Supersonic HD07 никель / медь</h2>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">28 октября 2026 • Sulpak</span>
+            <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">239 900 ₸</span>
+          </div>
+        </div>
+
+        <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+          <a href="#review" class="font-label text-label-md text-secondary" data-design-text-token="label-md">Оставить отзыв</a>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-outline bg-surface-container-lowest text-secondary font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">replay</span>
+            <span data-design-text-token="label-md">Повторить</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Account Quick Links -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant divide-y divide-outline-variant">
+        <a href="#addresses" class="flex items-center justify-between px-gutter-lg py-gutter-md">
+          <span class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+            <span class="material-symbols-outlined text-title-md text-secondary">location_on</span>
+            <span data-design-text-token="body-md">Адреса и постаматы</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md text-on-surface-variant">chevron_right</span>
+        </a>
+        <a href="#cards" class="flex items-center justify-between px-gutter-lg py-gutter-md">
+          <span class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+            <span class="material-symbols-outlined text-title-md text-primary">credit_card</span>
+            <span data-design-text-token="body-md">Способы оплаты</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md text-on-surface-variant">chevron_right</span>
+        </a>
+        <a href="#notifications" class="flex items-center justify-between px-gutter-lg py-gutter-md">
+          <span class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant">notifications</span>
+            <span data-design-text-token="body-md">Уведомления и акции</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md text-on-surface-variant">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Shared Mobile Bottom Navigation -->
+    <nav class="sticky bottom-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs" aria-label="Нижняя навигация">
+      <a href="#home" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md">home</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Главная</span>
+      </a>
+      <a href="#catalog" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md">grid_view</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Каталог</span>
+      </a>
+      <a href="#cart" class="relative flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md">shopping_cart</span>
+        <span class="absolute top-0 right-4 min-w-4 h-4 px-1 rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">3</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Корзина</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center gap-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">person</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Профиль</span>
+      </a>
+    </nav>
+
+  </div>

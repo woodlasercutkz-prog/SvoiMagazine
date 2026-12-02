@@ -1,0 +1,228 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+        <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+        <span>/</span>
+        <span class="text-on-surface" data-design-text-token="body-sm">Возвраты и споры</span>
+      </nav>
+
+      <!-- Gradient Returns & Disputes Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">НОВЫЕ ЗАЯВКИ</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">3</h1>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Требуют решения в течение 24 часов</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ОТКРЫТЫЕ СПОРЫ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">1</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">На рассмотрении арбитража</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">РЕШЕНО ЗА МЕСЯЦ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">14</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Средний срок ответа: 1.5 дня</span>
+        </div>
+      </section>
+
+      <!-- Filter Pills -->
+      <div class="flex flex-wrap items-center gap-gutter-sm" id="return-filters">
+        <button type="button" data-filter="all" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все заявки (20)</button>
+        <button type="button" data-filter="pending" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Требуют решения (3)</button>
+        <button type="button" data-filter="exchange" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Обмен (2)</button>
+        <button type="button" data-filter="dispute" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Споры (1)</button>
+        <button type="button" data-filter="approved" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Одобренные (10)</button>
+      </div>
+
+      <!-- Return, Exchange & Dispute Cards -->
+      <section class="flex flex-col gap-gutter-lg" id="return-list">
+
+        <!-- Case 0: Exchange Request -->
+        <article data-status="exchange" class="return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="%BASE%img/cbe2a79e.webp" alt="Фен Dyson Supersonic HD07" class="w-16 h-16 rounded object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">EXC-40912</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Обмен товара</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07 никель / медь</span>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Айдар Н. • 30.11.2026 • Заказ № SM-849201 • 239 900 ₸</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Ожидает подтверждения обмена</span>
+          </div>
+
+          <div class="rounded bg-secondary-container/30 border border-secondary p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-secondary">swap_horiz</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Запрос замены: Берлинская лазурь / медный (арт. HD07-BL)</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">На складе: 6 шт. • Покупатель сдаст исходный товар в Постамат № 14</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">Доплата 0 ₸</span>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-end gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-surface-container-low border border-outline-variant text-error font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Отклонить обмен
+            </button>
+            <button type="button" class="px-gutter-xl py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+              Одобрить обмен и зарезервировать
+            </button>
+          </div>
+        </article>
+
+        <!-- Case 1: New Return Request (Pending Decision) -->
+        <article data-status="pending" class="return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-16 h-16 rounded object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">RET-409218</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07 никель / медь</span>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Мадина К. • 29.11.2026 • Заказ № SM-849112 • 239 900 ₸</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Ожидает решения • 19 ч</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg bg-surface-container-low rounded border border-outline-variant p-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Причина возврата</span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Не подошёл цвет / комплектация</span>
+            </div>
+            <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Комментарий покупателя</span>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                Заказывала в подарок, коробка не вскрывалась, заводская пломба целая. Хочу вернуть и заказать другой оттенок.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фото упаковки 1" class="w-16 h-16 rounded object-cover border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фото пломбы 2" class="w-16 h-16 rounded object-cover border border-outline-variant">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 фото прикреплены покупателем</span>
+          </div>
+
+          <!-- Seller Decision Form -->
+          <div class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <label for="comment-1" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Комментарий продавца (необязательно при одобрении)</label>
+            <textarea id="comment-1" rows="2" placeholder="Укажите причину отказа или инструкции для покупателя..." class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary"></textarea>
+            <div class="flex flex-wrap items-center justify-end gap-gutter-md">
+              <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-surface-container-low border border-outline-variant text-error font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+                Отклонить заявку
+              </button>
+              <button type="button" class="px-gutter-xl py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+                Одобрить возврат
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 2: Active Dispute (Arbitration) -->
+        <article data-status="dispute" class="return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJWyygAVxsNbp4iIJpcJRYBgiLxIld27ema5S0XuHAyiIq70dbClhe9VvRB3xce4pMdWxORAxAUhVw5p-qkbq0-I5cc-7-nKNuqIIFCt9AANM6UVt1grK1detECj-BH77r4fee-artE5JfojY5Jap11HQdbwl8JewyFu1z1YSoRdwnoYONNEiJz0vc5BSQjT2-mQSHS0aeY9WderjTl0h5lH6B_PEav9lofQbIcjdteINEDIiv" alt="Apple MacBook Air 13 M3" class="w-16 h-16 rounded object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">DSP-10482</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple MacBook Air 13 M3 16/512 ГБ</span>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Ержан Т. • 27.11.2026 • Заказ № SM-847504 • 689 900 ₸</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-warning font-label text-label-md" data-design-text-token="label-md">Спор в арбитраже • 14 ч</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg bg-surface-container-low rounded border border-outline-variant p-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Предмет спора</span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Битый пиксель / дефект экрана</span>
+            </div>
+            <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Позиция покупателя</span>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                После первого включения на тёмном фоне заметна светлая точка в правом углу. Прошу замену устройства или полный возврат средств.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Загрузите акт диагностики или видео отгрузки до 30.11.2026</span>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+                Чат с арбитражем
+              </button>
+              <button type="button" class="px-gutter-xl py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+                Загрузить доказательства
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 3: Approved Return -->
+        <article data-status="approved" class="return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFPgjLcvgd3_jERXxZKr1uAhq9uz-ZicM5vWIaSBZEvTvRnXxpvbU2i0tO40lTEkiP67PPXo_kto8I7RwQ2OfKAzqaeOaeLlhMXjp3Ag8GI8HJ1YmH-lJqUhIXs6FTNn-HRriCwowBJle3FHjWOK4JjKNOTtT7oiOcGTn9fwyR4FVYTwOpIM9NkTnoL5wo_jnHoXtpYYuv2POsNkmCZWNo7ht1jZNTzcuCPwSDEThskj9ijg" alt="Кофемашина De&#39;Longhi Magnifica S" class="w-16 h-16 rounded object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">RET-408995</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Кофемашина De&#39;Longhi Magnifica S</span>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Динара С. • 24.11.2026 • Заказ № SM-846320 • 219 990 ₸</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Одобрено • Ожидает сдачи</span>
+          </div>
+
+          <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Причина: повреждена внешняя упаковка при доставке. Покупателю выдан QR-код для сдачи в постамат; возврат средств произойдёт автоматически после проверки на складе.
+          </p>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

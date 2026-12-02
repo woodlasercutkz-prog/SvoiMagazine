@@ -1,0 +1,83 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Настройки магазина</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Store Profile -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Профиль магазина</h2>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-store-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Название на витрине</label>
+          <input id="m-store-name" type="text" value="ТехноДом Алматы" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-store-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">WhatsApp техподдержки</label>
+          <input id="m-store-phone" type="tel" value="+7 708 124 18 53" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-store-address" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Склад отгрузки</label>
+          <input id="m-store-address" type="text" value="г. Алматы, ул. Тимирязева, 42" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+        </div>
+      </section>
+
+      <!-- Bank Details -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Реквизиты</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Проверено</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-legal-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Юридическое лицо</label>
+          <input id="m-legal-name" type="text" value="ТОО «ТехноДом Алматы»" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-legal-bin" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">БИН</label>
+          <input id="m-legal-bin" type="text" value="180540021948" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-bank-iban" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Расчётный счёт (ИИК)</label>
+          <input id="m-bank-iban" type="text" value="KZ846017131000049201" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">
+        </div>
+      </section>
+
+      <!-- Operational Toggles -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Параметры работы</span>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Рассрочка 0-0-12 / 0-0-24</span>
+        </label>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Отгрузка через Постамат</span>
+        </label>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">2FA-активация (Продавец + Разработчик)</span>
+        </label>
+      </section>
+
+    </main>
+
+    <!-- Bottom Save Bar -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md mt-auto">
+      <button type="button" class="w-full py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+        Сохранить настройки
+      </button>
+    </footer>
+
+  </div>

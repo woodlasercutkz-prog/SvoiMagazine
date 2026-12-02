@@ -1,0 +1,58 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#home" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Подарочная карта</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Live Gradient Card -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Свой магазин</span>
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">GIFT CARD</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-display text-display-lg-mobile text-on-primary tabular-nums" data-design-text-token="display-lg-mobile">50 000 ₸</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Для Асель Н. • С днём рождения!</span>
+        </div>
+      </section>
+
+      <!-- Denomination -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Номинал</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="py-gutter-sm rounded border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">10 000 ₸</button>
+          <button type="button" class="py-gutter-sm rounded border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">25 000 ₸</button>
+          <button type="button" class="py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg tabular-nums" data-design-text-token="label-lg">50 000 ₸</button>
+          <button type="button" class="py-gutter-sm rounded border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">100 000 ₸</button>
+        </div>
+      </section>
+
+      <!-- Recipient Inputs -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="gift-phone-mobile" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">WhatsApp или телефон получателя</label>
+          <input id="gift-phone-mobile" type="tel" value="+7 701 555 24 10" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="gift-msg-mobile" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Поздравление</label>
+          <textarea id="gift-msg-mobile" rows="2" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">С днём рождения! Приятных покупок в Своём магазине.</textarea>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md mt-auto">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg tabular-nums">
+        <span data-design-text-token="label-lg">Оформить • 50 000 ₸</span>
+      </button>
+    </footer>
+
+  </div>

@@ -1,0 +1,140 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Возвраты и споры</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Gradient Summary -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md tabular-nums">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">НОВЫЕ ЗАЯВКИ</span>
+          <span class="font-display text-display-lg-mobile text-on-primary" data-design-text-token="display-lg-mobile">3 заявки</span>
+        </div>
+        <div class="flex flex-col items-end gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">1 спор</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Решено за месяц: 14</span>
+        </div>
+      </section>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto" id="m-return-filters">
+        <button type="button" data-filter="all" class="m-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (20)</button>
+        <button type="button" data-filter="pending" class="m-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Новые (3)</button>
+        <button type="button" data-filter="exchange" class="m-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Обмен (2)</button>
+        <button type="button" data-filter="dispute" class="m-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Споры (1)</button>
+        <button type="button" data-filter="approved" class="m-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Одобрено (10)</button>
+      </div>
+
+      <!-- Cases List -->
+      <section class="flex flex-col gap-gutter-lg" id="m-return-list">
+
+        <!-- Case 0: Exchange -->
+        <article data-status="exchange" class="m-return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">EXC-40912</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Обмен товара</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <img src="%BASE%img/cbe2a79e.webp" alt="Фен Dyson Supersonic HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Айдар Н. • 239 900 ₸ • 30.11.2026</span>
+            </div>
+          </div>
+
+          <div class="rounded bg-secondary-container/30 border border-secondary p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Замена: Берлинская лазурь / медный</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">На складе 6 шт. • Доплата 0 ₸</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant text-error font-label text-label-lg" data-design-text-token="label-lg">
+              Отклонить
+            </button>
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+              Одобрить обмен
+            </button>
+          </div>
+        </article>
+
+        <!-- Case 1: Pending -->
+        <article data-status="pending" class="m-return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">RET-409218</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Ожидает решения</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Мадина К. • 239 900 ₸ • 29.11.2026</span>
+            </div>
+          </div>
+
+          <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Причина: не подошёл цвет</span>
+            <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+              Коробка не вскрывалась, заводская пломба целая.
+            </p>
+          </div>
+
+          <textarea aria-label="Комментарий продавца" rows="2" placeholder="Комментарий покупателю..." class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface placeholder:text-on-surface-variant"></textarea>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant text-error font-label text-label-lg" data-design-text-token="label-lg">
+              Отклонить
+            </button>
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+              Одобрить
+            </button>
+          </div>
+        </article>
+
+        <!-- Case 2: Dispute -->
+        <article data-status="dispute" class="m-return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">DSP-10482</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-warning font-label text-label-md" data-design-text-token="label-md">Спор • 14 ч</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJWyygAVxsNbp4iIJpcJRYBgiLxIld27ema5S0XuHAyiIq70dbClhe9VvRB3xce4pMdWxORAxAUhVw5p-qkbq0-I5cc-7-nKNuqIIFCt9AANM6UVt1grK1detECj-BH77r4fee-artE5JfojY5Jap11HQdbwl8JewyFu1z1YSoRdwnoYONNEiJz0vc5BSQjT2-mQSHS0aeY9WderjTl0h5lH6B_PEav9lofQbIcjdteINEDIiv" alt="Apple MacBook Air 13 M3" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">MacBook Air 13 M3 16/512</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Ержан Т. • 689 900 ₸ • 27.11.2026</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+            Покупатель заявил дефект экрана. Прикрепите видео отгрузки до 30.11.2026.
+          </p>
+
+          <button type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            Загрузить доказательства
+          </button>
+        </article>
+
+        <!-- Case 3: Approved -->
+        <article data-status="approved" class="m-return-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">RET-408995</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Одобрено</span>
+          </div>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Кофемашина De&#39;Longhi Magnifica S</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Динара С. • 219 990 ₸ • Ожидает сдачи в постамат</span>
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>

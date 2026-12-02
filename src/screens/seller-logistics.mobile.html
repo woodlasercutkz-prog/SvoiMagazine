@@ -1,0 +1,89 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Логистика и отгрузка</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Gradient Summary -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md tabular-nums">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">К ОТГРУЗКЕ</span>
+          <span class="font-display text-display-lg-mobile text-on-primary" data-design-text-token="display-lg-mobile">6 заказов</span>
+        </div>
+        <div class="flex flex-col items-end gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Забор в 17:00</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Передано: 28</span>
+        </div>
+      </section>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto" id="m-log-filters">
+        <button type="button" data-filter="all" class="m-log-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (3)</button>
+        <button type="button" data-filter="ready" class="m-log-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Готовы (1)</button>
+        <button type="button" data-filter="packing" class="m-log-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Сборка (1)</button>
+        <button type="button" data-filter="shipped" class="m-log-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Переданы (1)</button>
+      </div>
+
+      <!-- Shipments Cards -->
+      <section class="flex flex-col gap-gutter-md" id="m-log-list">
+
+        <article data-state="ready" class="m-log-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849201</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Готов к отгрузке</span>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">iPhone 15 Pro 256 ГБ</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Постамат № 42 • 0.45 кг</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">
+              Накладная
+            </button>
+            <button type="button" class="py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+              Этикетка
+            </button>
+          </div>
+        </article>
+
+        <article data-state="packing" class="m-log-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849188</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">На сборке</span>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Курьер • До 17:00 • 1.85 кг</span>
+            </div>
+          </div>
+          <button type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            Подтвердить сборку
+          </button>
+        </article>
+
+        <article data-state="shipped" class="m-log-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849154</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Передан курьеру</span>
+          </div>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Робот-пылесос Roborock S8</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Постамат № 18 • Акт № ACT-2026-1129</span>
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>

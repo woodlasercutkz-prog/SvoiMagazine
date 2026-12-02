@@ -1,0 +1,185 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+        <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+        <span>/</span>
+        <span class="text-on-surface" data-design-text-token="body-sm">API и вебхуки для разработчика</span>
+      </nav>
+
+      <!-- Gradient API Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ДОСТУПНОСТЬ API</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">99.98%</h1>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">REST API v1 и вебхуки работают штатно</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ЗАПРОСОВ ЗА 24 ЧАСА</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">1 420</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Доля ошибок: 0.2% • Среднее: 54 мс</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">2FA-ЭНДПОИНТ</span>
+          <span class="font-display text-display-lg text-on-primary" data-design-text-token="display-lg">Активен</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Генерация 6-значных кодов по номеру</span>
+        </div>
+      </section>
+
+      <!-- Main Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-start">
+
+        <!-- Left 2 Columns: 2FA Endpoint + Webhooks + Request Log -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-lg">
+
+          <!-- 2FA Endpoint Card -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="px-gutter-sm py-gutter-xs rounded bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">POST</span>
+                <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/v1/auth/2fa/generate</span>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Подключён к WhatsApp</span>
+            </div>
+
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Эндпоинт принимает текст активации «Прошу активировать мой профиль в приложении! Мой номер 7ХХХ ХХХ ХХ ХХ.» и возвращает 6-значный код 2FA для отправки покупателю.
+            </p>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">{&#34;phone&#34;: &#34;77081241853&#34;, &#34;code&#34;: &#34;482915&#34;, &#34;ttl&#34;: 300}</span>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+                Тест 2FA-запроса
+              </button>
+            </div>
+          </section>
+
+          <!-- Webhooks Card -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Вебхуки уведомлений</h2>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-md">
+                Проверить доставку
+              </button>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="webhook-url" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Endpoint URL</label>
+              <input id="webhook-url" type="url" value="https://api.technodom-almaty.kz/webhooks/svoymagazin" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface">
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">order.created</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">order.paid</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">return.requested</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-mono text-mono-sm" data-design-text-token="mono-sm">auth.2fa_requested</span>
+            </div>
+          </section>
+
+          <!-- Request Log Card -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Журнал запросов</h2>
+
+            <div class="flex flex-col divide-y divide-outline-variant">
+              <div class="py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-success font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">200 OK</span>
+                  <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">POST /v1/auth/2fa/generate</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:08:12 • 42 мс</span>
+              </div>
+
+              <div class="py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-success font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">200 OK</span>
+                  <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">GET /v1/orders?status=new</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:05:49 • 68 мс</span>
+              </div>
+
+              <div class="py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-success font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">201 OK</span>
+                  <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">POST /v1/webhooks/dispatch</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">13:59:04 • 115 мс</span>
+              </div>
+
+              <div class="py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-error font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">401 ERR</span>
+                  <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">GET /v1/payouts/statement</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">13:41:18 • 19 мс</span>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Column: API Keys -->
+        <aside class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">API-ключи</h2>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PRODUCTION KEY</span>
+              <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">sm_live_98a4f2c1••••7e3b</span>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-secondary text-on-secondary font-label text-label-md" data-design-text-token="label-md">Копировать</button>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-lowest border border-outline-variant text-error font-label text-label-md" data-design-text-token="label-md">Сбросить</button>
+              </div>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">SANDBOX KEY</span>
+              <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">sm_test_31d9b04a••••1c82</span>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-lowest border border-outline-variant text-secondary font-label text-label-md" data-design-text-token="label-md">Копировать</button>
+              </div>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">WEBHOOK SECRET</span>
+              <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">whsec_k92m••••40pz</span>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

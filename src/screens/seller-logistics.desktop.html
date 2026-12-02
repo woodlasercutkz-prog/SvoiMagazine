@@ -1,0 +1,225 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+        <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+        <span>/</span>
+        <span class="text-on-surface" data-design-text-token="body-sm">Логистика и печать накладных</span>
+      </nav>
+
+      <!-- Gradient Logistics Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">К ОТГРУЗКЕ СЕГОДНЯ</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">6</h1>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Ожидают сборки и маркировки</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ПРИЕЗД КУРЬЕРА</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">17:00</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Склад: ул. Тимирязева, 42</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ПЕРЕДАНО ЗА НЕДЕЛЮ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">28</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Без задержек по срокам: 100%</span>
+        </div>
+      </section>
+
+      <!-- Filter & Bulk Actions Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm" id="log-filters">
+          <button type="button" data-filter="all" class="log-filter-btn px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все отгрузки (3)</button>
+          <button type="button" data-filter="ready" class="log-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Готовы (1)</button>
+          <button type="button" data-filter="packing" class="log-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">На сборке (1)</button>
+          <button type="button" data-filter="shipped" class="log-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Переданы (1)</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-surface-container-lowest border border-outline-variant text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-md">
+            Сформировать акт передачи
+          </button>
+          <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-md">
+            Печать выбранных этикеток
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Grid: Shipments Queue + Thermal Label Preview -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-start">
+
+        <!-- Left 2 Columns: Shipments List -->
+        <section class="lg:col-span-2 flex flex-col gap-gutter-md" id="log-list">
+
+          <!-- Shipment 1: Ready -->
+          <article data-state="ready" class="log-card bg-surface-container-lowest rounded-md border-2 border-secondary p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" checked aria-label="Выбрать заказ SM-849201" class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849201</span>
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple iPhone 15 Pro 256 ГБ</span>
+                  </div>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Постамат № 42 (пр. Абая, 109) • Получатель: Айдар Н.</span>
+                </div>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Готов к отгрузке</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Трек: KZ-SM-849201 • Вес: 0.45 кг</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Накладная</button>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-secondary text-on-secondary font-label text-label-md" data-design-text-token="label-md">Этикетка</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Shipment 2: Packing -->
+          <article data-state="packing" class="log-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" checked aria-label="Выбрать заказ SM-849188" class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849188</span>
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+                  </div>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Курьер по Алматы (ул. Сатпаева, 22) • Мадина К.</span>
+                </div>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">На сборке</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Отгрузить до 17:00 • Вес: 1.85 кг</span>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">Подтвердить сборку</button>
+            </div>
+          </article>
+
+          <!-- Shipment 3: Shipped -->
+          <article data-state="shipped" class="log-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" aria-label="Выбрать заказ SM-849154" class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXPx0K-GFMUM0UIQ31wpLSFT1in1RKTOsbj3pVMQg4L4L8m7Uv7okimxO2qOboyeC0_qLPwsq23VcwbfIvNc2ptaCZfqTPaAQYZuZRASxm2NTTZEje_zQOzIlY2ytZ99oTuOeQIfpnriYnEku7Gb5Tn6Up3bsLHAoBrAe2XTS6zvUn7h8d_UVRF0S69_FQMH3yTc3N9aJKXrEPh6YRedUo_0GsVcdMQLkvvq7O-Mi9IVxFgMk" alt="Робот-пылесос Roborock S8" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">SM-849154</span>
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Робот-пылесос Roborock S8</span>
+                  </div>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Постамат № 18 (ТРЦ Dostyk Plaza) • Тимур А.</span>
+                </div>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Передан курьеру</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Акт № ACT-2026-1129 • Передан в 12:40</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">В пути в постамат</span>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- Right Column: Thermal Shipping Label Preview -->
+        <aside class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Макет этикетки</h2>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">100 × 150 мм</span>
+          </div>
+
+          <!-- Thermal Label Box -->
+          <div class="rounded border-2 border-on-surface bg-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+              <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">ALA-042</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">НАЗНАЧЕНИЕ</span>
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Постамат № 42 • пр. Абая, 109</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Получатель: Айдар Н.</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm border-y border-outline py-gutter-sm tabular-nums">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">ЗАКАЗ</span>
+                <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">SM-849201</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">ВЕС / МЕСТ</span>
+                <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">0.45 кг • 1/1</span>
+              </div>
+            </div>
+
+            <!-- Simulated Barcode -->
+            <div class="flex flex-col items-center gap-gutter-xs py-gutter-sm">
+              <div class="w-full h-12 flex items-stretch justify-between gap-gutter-xs px-gutter-sm" aria-hidden="true">
+                <span class="w-1 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1.5 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1 bg-on-surface"></span>
+                <span class="w-1 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1.5 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1 bg-on-surface"></span>
+                <span class="w-1.5 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1 bg-on-surface"></span>
+                <span class="w-0.5 bg-on-surface"></span>
+                <span class="w-1 bg-on-surface"></span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">*KZ-SM-849201*</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <button type="button" class="w-full py-gutter-sm px-gutter-lg rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+              Распечатать этикетку
+            </button>
+            <button type="button" class="w-full py-gutter-sm px-gutter-lg rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Открыть накладную ТТН
+            </button>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

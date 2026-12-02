@@ -1,0 +1,180 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs & Title -->
+      <div class="flex flex-col gap-gutter-sm">
+        <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+          <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+          <span>/</span>
+          <a href="#catalog" class="hover:text-secondary" data-design-text-token="body-sm">Каталог товаров</a>
+          <span>/</span>
+          <span class="text-on-surface" data-design-text-token="body-sm">Новый товар</span>
+        </nav>
+        <h1 class="font-display text-display-lg text-on-surface" data-design-text-token="display-lg">Добавление нового товара</h1>
+      </div>
+
+      <!-- 2-Column Layout: Form + Live Card Preview -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Product Form (8 cols) -->
+        <form class="lg:col-span-8 flex flex-col gap-gutter-xl">
+
+          <!-- Basic Info -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">1. Основная информация</h2>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="prod-title" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Название товара</label>
+              <input id="prod-title" type="text" value="Apple iPhone 16 Pro 256 ГБ Натуральный титан" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-cat" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Категория</label>
+                <select id="prod-cat" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+                  <option>Смартфоны и гаджеты</option>
+                  <option>Ноутбуки и ПК</option>
+                  <option>Бытовая техника</option>
+                  <option>ТВ и аудио</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-brand" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Бренд</label>
+                <input id="prod-brand" type="text" value="Apple" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-sku" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Артикул (SKU)</label>
+                <input id="prod-sku" type="text" value="SM-IP16P-256" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+            </div>
+          </section>
+
+          <!-- Photos -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">2. Фотографии товара</h2>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">До 8 фото • Первое станет обложкой</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <div class="relative w-24 h-24 rounded-md border-2 border-secondary overflow-hidden shrink-0">
+                <img src="%BASE%img/be871ad6.webp" alt="Главное фото товара" class="w-full h-full object-cover">
+                <span class="absolute bottom-1 left-1 px-gutter-xs rounded bg-surface-container-lowest text-on-surface font-label text-label-md" data-design-text-token="label-md">Обложка</span>
+              </div>
+              <div class="relative w-24 h-24 rounded-md border border-outline-variant overflow-hidden shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpGRGJVG7aVe3caT0ovZx56WpQR0fwhegidH-tZp29hkBaMiFxMSKjLEZTrv9DiUXT1sNiSLykOwpp3fffx3iT13fpC1ElUOp9RcY6H8J19YNHQtBB1LwKE-XdsGpEA1Zzsoh9doBAc6t0RaFOuAJ3h09Bdf7n9NUoYlRWDl01yqKvcQZsCCLXb_9EfNbmO_BOLAGvl5o9xyYZjqZCMWazSB7LhdwEnM7yvYQa1rCAoo9ikA" alt="Дополнительное фото" class="w-full h-full object-cover">
+              </div>
+              <button type="button" class="w-24 h-24 rounded-md border border-dashed border-outline bg-surface-container-low hover:border-secondary flex flex-col items-center justify-center gap-gutter-xs text-secondary transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-headline-md">add_a_photo</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Добавить</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Pricing, Stock & Installments -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">3. Цена, остаток и рассрочка</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-price" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Цена продажи, ₸</label>
+                <input id="prod-price" type="text" value="699 990" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-old-price" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Старая цена, ₸</label>
+                <input id="prod-old-price" type="text" value="749 990" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-stock" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Остаток на складе, шт</label>
+                <input id="prod-stock" type="number" value="18" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-xl pt-gutter-xs">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Рассрочка 0-0-12</span>
+              </label>
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Рассрочка 0-0-24</span>
+              </label>
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Доставка в Постамат</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Description -->
+          <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">4. Описание товара</h2>
+            <textarea aria-label="Описание товара" rows="4" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">Официальная поставка с гарантией 12 месяцев. Дисплей Super Retina XDR 6.3&#34;, чип A18 Pro, поддержка eSIM и быстрой зарядки MagSafe.</textarea>
+          </section>
+
+        </form>
+
+        <!-- Right: Live Card Preview & Publish Actions (4 cols) -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg sticky top-24">
+          <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">ПРЕДПРОСМОТР НА ВИТРИНЕ</span>
+
+            <div class="rounded-md border border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+              <div class="relative rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLEfk5z0r2Y5OgRApJlEIk_4LpZxZfrccSbS0q_YPy-YoBH0tcdxYJt_K2MPDTvZHi6Qw_0i085kV-J1doqpiQheEvDw1aQjzU8eamHhX-YMghjz3WBjMebiSUjhITIpw7PKV5KO3aRbEQdwlZgBpD0Jm-Vp6b-IIBsKIAqfT8D8lcQBtxrehDHiao9uNsOEdlnOr0Bj-f3fqIB0BjO6abgVECXG6NXZ6P90-07_qWwc_QU08" alt="Предпросмотр товара" class="w-full h-48 object-cover">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">0-0-12</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple iPhone 16 Pro 256 ГБ Натуральный титан</span>
+                <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">699 990 ₸</span>
+                <span class="font-body text-body-sm text-secondary tabular-nums" data-design-text-token="body-sm">58 333 ₸ × 12 мес • В Постамат завтра</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button type="button" class="w-full py-gutter-md px-gutter-xl rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+                Опубликовать товар
+              </button>
+              <button type="button" class="w-full py-gutter-sm px-gutter-xl rounded border border-outline bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">
+                Сохранить черновик
+              </button>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

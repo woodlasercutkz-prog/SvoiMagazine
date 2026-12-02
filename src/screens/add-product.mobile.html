@@ -1,0 +1,87 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Новый товар</h1>
+      </a>
+      <button type="button" class="font-label text-label-md text-secondary" data-design-text-token="label-md">Черновик</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Photos -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Фотографии (до 8 шт.)</span>
+        <div class="flex items-center gap-gutter-sm overflow-x-auto">
+          <img src="%BASE%img/be871ad6.webp" alt="Обложка товара" class="w-16 h-16 rounded object-cover border-2 border-secondary shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpGRGJVG7aVe3caT0ovZx56WpQR0fwhegidH-tZp29hkBaMiFxMSKjLEZTrv9DiUXT1sNiSLykOwpp3fffx3iT13fpC1ElUOp9RcY6H8J19YNHQtBB1LwKE-XdsGpEA1Zzsoh9doBAc6t0RaFOuAJ3h09Bdf7n9NUoYlRWDl01yqKvcQZsCCLXb_9EfNbmO_BOLAGvl5o9xyYZjqZCMWazSB7LhdwEnM7yvYQa1rCAoo9ikA" alt="Фото 2" class="w-16 h-16 rounded object-cover border border-outline-variant shrink-0">
+          <button type="button" class="w-16 h-16 rounded border border-dashed border-outline bg-surface-container-low flex items-center justify-center text-secondary shrink-0" aria-label="Добавить фото">
+            <span class="material-symbols-outlined text-title-md">add_a_photo</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Basic Info -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-prod-title" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Название товара</label>
+          <input id="m-prod-title" type="text" value="Apple iPhone 16 Pro 256 ГБ" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-prod-cat" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Категория</label>
+          <select id="m-prod-cat" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+            <option>Смартфоны и гаджеты</option>
+            <option>Ноутбуки и ПК</option>
+            <option>Бытовая техника</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-prod-price" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Цена, ₸</label>
+            <input id="m-prod-price" type="text" value="699 990" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-prod-stock" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Остаток, шт</label>
+            <input id="m-prod-stock" type="number" value="18" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+          </div>
+        </div>
+      </section>
+
+      <!-- Installment & Delivery Options -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Условия продажи</span>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Рассрочка 0-0-12 (58 333 ₸/мес)</span>
+        </label>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Рассрочка 0-0-24</span>
+        </label>
+        <label class="flex items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Доставка в Постамат</span>
+        </label>
+      </section>
+
+      <!-- Description -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+        <label for="m-prod-desc" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Описание</label>
+        <textarea id="m-prod-desc" rows="3" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">Официальная поставка с гарантией 12 месяцев. Поддержка eSIM и MagSafe.</textarea>
+      </section>
+
+    </main>
+
+    <!-- Bottom Publish Bar -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md mt-auto">
+      <button type="button" class="w-full py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+        Опубликовать товар
+      </button>
+    </footer>
+
+  </div>

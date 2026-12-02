@@ -1,0 +1,78 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="#profile" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Помощь и FAQ</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Gradient Search Card -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Чем мы можем помочь?</h2>
+        <label class="relative flex items-center w-full">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md">search</span>
+          <input type="search" aria-label="Поиск по вопросам" placeholder="Поиск: постамат, рассрочка" class="w-full rounded border-0 bg-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+        </label>
+      </section>
+
+      <!-- Topic Pills -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto">
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">Все темы</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Доставка</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Рассрочка</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Возврат</button>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant divide-y divide-outline-variant">
+        <details open class="p-gutter-lg">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none font-title text-title-md text-on-surface">
+            <span data-design-text-token="title-md">Как забрать заказ из Постамата?</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0">expand_more</span>
+          </summary>
+          <p class="pt-gutter-sm font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Отсканируйте QR-код из раздела «Заказы» на экране постамата или введите 6-значный код из SMS. Хранение бесплатно 3 дня.
+          </p>
+        </details>
+
+        <details open class="p-gutter-lg">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none font-title text-title-md text-on-surface">
+            <span data-design-text-token="title-md">Как оформить рассрочку 0-0-12?</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0">expand_more</span>
+          </summary>
+          <p class="pt-gutter-sm font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Выберите «Рассрочка» при оформлении заказа. Одобрение онлайн за 1–2 минуты без переплаты и первоначального взноса.
+          </p>
+        </details>
+
+        <details class="p-gutter-lg">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none font-title text-title-md text-on-surface">
+            <span data-design-text-token="title-md">Как вернуть товар?</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0">expand_more</span>
+          </summary>
+          <p class="pt-gutter-sm font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Возврат возможен в течение 14 дней через любой постамат или пункт приёма продавца.
+          </p>
+        </details>
+      </section>
+
+      <!-- Support Contact -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md pb-section">
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">+7 708 124 18 53</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp</span>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Чат</span>
+        </button>
+      </section>
+
+    </main>
+
+  </div>

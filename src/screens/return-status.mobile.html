@@ -1,0 +1,94 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#orders" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Статус заявки</h1>
+      </a>
+      <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">EXC-40912</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Mode Switcher -->
+      <section class="grid grid-cols-2 gap-gutter-sm bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xs" aria-label="Сценарий заявки">
+        <button id="m-rs-tab-exchange" type="button" onclick="setMobileStatusMode(&#39;exchange&#39;)" class="py-gutter-xs rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">Обмен</button>
+        <button id="m-rs-tab-return" type="button" onclick="setMobileStatusMode(&#39;return&#39;)" class="py-gutter-xs rounded text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Возврат</button>
+      </section>
+
+      <!-- QR Code Card -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden flex flex-col">
+        <div class="bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex flex-col gap-gutter-xs">
+          <span id="m-rs-qr-eyebrow" class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ОБМЕН • СДАЧА ДО 02.12</span>
+          <h2 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Постамат № 14 • пр. Абая, 109</h2>
+        </div>
+
+        <div class="p-gutter-lg flex flex-col items-center gap-gutter-md text-center">
+          <div class="p-gutter-md rounded-md bg-surface-container-lowest border border-outline-variant">
+            <svg width="152" height="152" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR-код для сдачи товара в постамат">
+              <rect width="21" height="21" fill="#FFFFFF"></rect>
+              <path fill="#181A1F" d="M1 1h7v7H1V1zm1 1v5h5V2H2zm1 1h3v3H3V3zm10-2h7v7h-7V1zm1 1v5h5V2h-5zm1 1h3v3h-3V3zM1 13h7v7H1v-7zm1 1v5h5v-5H2zm1 1h3v3H3v-3zm6-14h1v2H9V1zm2 0h1v1h-1V1zm0 2h1v2h-1V3zm-2 2h1v2H9V5zm2 2h1v1h-1V7zm-2 2h2v1H9V9zm3 0h1v2h-1V9zm2 0h2v1h-2V9zm3 0h3v1h-3V9zM1 9h2v1H1V9zm3 0h2v1H4V9zm3 0h1v2H7V9zm-6 2h3v1H1v-1zm4 0h1v1H5v-1zm4 0h2v1H9v-1zm3 1h1v2h-1v-2zm2-1h2v1h-2v-1zm4 0h2v2h-2v-2zm-4 3h1v2h-1v-2zm2 0h2v1h-2v-1zm3 1h1v2h-1v-2zm-5 2h2v1h-2v-1zm3 1h2v2h-2v-2zm-5 1h1v2h-1v-2zm2 1h2v1h-2v-1zm4 0h1v1h-1v-1zm-9-5h1v2h-1v-2zm2 1h1v2h-1v-2zm-2 3h2v1H9v-1zm2 1h1v2h-1v-2z"></path>
+            </svg>
+          </div>
+
+          <div class="w-full rounded bg-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Код ячейки</span>
+            <span class="font-mono text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">481-920</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 id="m-rs-timeline-heading" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Этапы обмена</h2>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-success">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Заявка создана</span>
+            </div>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">28.11</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-secondary">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">qr_code_2</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Сдача в постамат</span>
+            </div>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">До 02.12</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-on-surface-variant">
+              <span id="m-rs-step3-icon" class="material-symbols-outlined text-title-md">local_shipping</span>
+              <span id="m-rs-step3-title" class="font-label text-label-md" data-design-text-token="label-md">Отправка замены</span>
+            </div>
+            <span id="m-rs-step3-sub" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Курьером • 0 ₸</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Item(s) -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md">
+          <img src="%BASE%img/cbe2a79e.webp" alt="Фен Dyson Supersonic HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">239 900 ₸ • Заказ № SM-849201</span>
+          </div>
+        </div>
+        <div id="m-rs-exchange-target" class="rounded bg-secondary-container/30 border border-secondary p-gutter-sm flex items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Замена: Берлинская лазурь / медный</span>
+          <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">0 ₸</span>
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="#chat" class="w-full py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg text-center" data-design-text-token="label-lg">Написать в поддержку</a>
+        <button id="m-rs-cancel-btn" type="button" class="w-full py-gutter-sm rounded border border-error text-error font-label text-label-lg" data-design-text-token="label-lg">Отменить обмен</button>
+      </div>
+
+    </main>
+
+  </div>

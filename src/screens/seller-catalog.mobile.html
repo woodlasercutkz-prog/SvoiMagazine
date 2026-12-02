@@ -1,0 +1,89 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Каталог и остатки</h1>
+      </a>
+      <a href="#add-product" class="px-gutter-md py-gutter-xs rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">+ Товар</a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Search -->
+      <label class="relative flex items-center">
+        <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md">search</span>
+        <input type="search" aria-label="Поиск по товару или SKU" placeholder="Поиск по названию или SKU" class="w-full min-w-0 rounded border border-outline bg-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+      </label>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto">
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (42)</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">В наличии (35)</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Мало (4)</button>
+      </div>
+
+      <!-- Product Inventory Cards -->
+      <section class="flex flex-col gap-gutter-md tabular-nums">
+
+        <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">iPhone 15 Pro 256 ГБ</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-IP15P-256 • 649 990 ₸</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">В наличии: 18 шт</span>
+            <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+              <button type="button" class="text-on-surface-variant" aria-label="Уменьшить">−</button>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">18</span>
+              <button type="button" class="text-on-surface-variant" aria-label="Увеличить">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Фен Dyson Supersonic HD07</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-DYS-HD07 • 239 900 ₸</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Мало: 3 шт</span>
+            <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+              <button type="button" class="text-on-surface-variant" aria-label="Уменьшить">−</button>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">3</span>
+              <button type="button" class="text-on-surface-variant" aria-label="Увеличить">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJWyygAVxsNbp4iIJpcJRYBgiLxIld27ema5S0XuHAyiIq70dbClhe9VvRB3xce4pMdWxORAxAUhVw5p-qkbq0-I5cc-7-nKNuqIIFCt9AANM6UVt1grK1detECj-BH77r4fee-artE5JfojY5Jap11HQdbwl8JewyFu1z1YSoRdwnoYONNEiJz0vc5BSQjT2-mQSHS0aeY9WderjTl0h5lH6B_PEav9lofQbIcjdteINEDIiv" alt="MacBook Air 13 M3" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">MacBook Air 13 M3</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-MBA-M3 • 750 000 ₸</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">В наличии: 11 шт</span>
+            <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+              <button type="button" class="text-on-surface-variant" aria-label="Уменьшить">−</button>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">11</span>
+              <button type="button" class="text-on-surface-variant" aria-label="Увеличить">+</button>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>

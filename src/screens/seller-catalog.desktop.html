@@ -1,0 +1,205 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Header + Add CTA -->
+      <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+            <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+            <span>/</span>
+            <span class="text-on-surface" data-design-text-token="body-sm">Каталог и остатки</span>
+          </nav>
+          <h1 class="font-display text-display-lg text-on-surface" data-design-text-token="display-lg">Каталог и остатки товаров</h1>
+        </div>
+        <a href="#add-product" class="inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-title-md">add</span>
+          <span data-design-text-token="label-lg">Добавить товар</span>
+        </a>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (42)</button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">В наличии (35)</button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Мало (4)</button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Нет на складе (3)</button>
+        </div>
+
+        <label class="relative flex items-center w-full sm:w-80">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md">search</span>
+          <input type="search" aria-label="Поиск по названию или SKU" placeholder="Поиск по названию или SKU" class="w-full min-w-0 rounded border border-outline bg-surface-container-lowest pl-10 pr-gutter-md py-gutter-xs font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary">
+        </label>
+      </div>
+
+      <!-- Inventory Table -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-surface-container-low border-b border-outline-variant">
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Товар и артикул</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Цена</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Рассрочка</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Остаток</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Статус</th>
+                <th class="px-gutter-xl py-gutter-md font-label text-label-md text-on-surface-variant text-right" data-design-text-token="label-md">Витрина</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant tabular-nums">
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple iPhone 15 Pro 256 ГБ</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-IP15P-256</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">649 990 ₸</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">0-0-12</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Уменьшить остаток">−</button>
+                    <span class="font-label text-label-md text-on-surface min-w-8 text-center" data-design-text-token="label-md">18 шт</span>
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Увеличить остаток">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">В наличии</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <input type="checkbox" checked aria-label="Показывать на витрине" class="rounded border-outline text-secondary focus:ring-secondary">
+                </td>
+              </tr>
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JsL-I2T-Llbk9i1vFd9GSJmZiRPQomIPMimeEDPKRvPVZQQRVZOhk6823iapxnvBqBgf4qvt0CJwM6UA95ARPnid4zkyIWtFzKoZyUF8emfxNfJ8UhA0xt1fcd0x5B7pbeJ6tiGJswk9PPgq2ND1amjyRdgqYT87V-xIxjx7au5vfkBA9cVZjNGfUOb7cvvFkXjKzRejd0u3L5-E6qII5Cj5_M8hsvNUou8LMVXMhdzX3g" alt="Фен Dyson Supersonic HD07" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-DYS-HD07</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">239 900 ₸</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">0-0-12</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Уменьшить остаток">−</button>
+                    <span class="font-label text-label-md text-on-surface min-w-8 text-center" data-design-text-token="label-md">3 шт</span>
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Увеличить остаток">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Мало</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <input type="checkbox" checked aria-label="Показывать на витрине" class="rounded border-outline text-secondary focus:ring-secondary">
+                </td>
+              </tr>
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJWyygAVxsNbp4iIJpcJRYBgiLxIld27ema5S0XuHAyiIq70dbClhe9VvRB3xce4pMdWxORAxAUhVw5p-qkbq0-I5cc-7-nKNuqIIFCt9AANM6UVt1grK1detECj-BH77r4fee-artE5JfojY5Jap11HQdbwl8JewyFu1z1YSoRdwnoYONNEiJz0vc5BSQjT2-mQSHS0aeY9WderjTl0h5lH6B_PEav9lofQbIcjdteINEDIiv" alt="Apple MacBook Air 13 M3" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Apple MacBook Air 13 M3</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-MBA-M3</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">750 000 ₸</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">0-0-24</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Уменьшить остаток">−</button>
+                    <span class="font-label text-label-md text-on-surface min-w-8 text-center" data-design-text-token="label-md">11 шт</span>
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Увеличить остаток">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">В наличии</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <input type="checkbox" checked aria-label="Показывать на витрине" class="rounded border-outline text-secondary focus:ring-secondary">
+                </td>
+              </tr>
+
+              <tr>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXPx0K-GFMUM0UIQ31wpLSFT1in1RKTOsbj3pVMQg4L4L8m7Uv7okimxO2qOboyeC0_qLPwsq23VcwbfIvNc2ptaCZfqTPaAQYZuZRASxm2NTTZEje_zQOzIlY2ytZ99oTuOeQIfpnriYnEku7Gb5Tn6Up3bsLHAoBrAe2XTS6zvUn7h8d_UVRF0S69_FQMH3yTc3N9aJKXrEPh6YRedUo_0GsVcdMQLkvvq7O-Mi9IVxFgMk" alt="Робот-пылесос Roborock S8" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Робот-пылесос Roborock S8</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">SM-RBR-S8</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">289 000 ₸</td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">0-0-12</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs">
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Уменьшить остаток">−</button>
+                    <span class="font-label text-label-md text-on-surface min-w-8 text-center" data-design-text-token="label-md">0 шт</span>
+                    <button type="button" class="text-on-surface-variant hover:text-on-surface" aria-label="Увеличить остаток">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-xl py-gutter-md">
+                  <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Нет на складе</span>
+                </td>
+                <td class="px-gutter-xl py-gutter-md text-right">
+                  <input type="checkbox" aria-label="Показывать на витрине" class="rounded border-outline text-secondary focus:ring-secondary">
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

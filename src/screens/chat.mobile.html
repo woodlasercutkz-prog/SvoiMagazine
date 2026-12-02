@@ -1,0 +1,81 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#help" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Поддержка</h1>
+          <span class="font-body text-body-sm text-success" data-design-text-token="body-sm">Алина • В сети</span>
+        </div>
+      </a>
+      <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">SM-849201</span>
+    </header>
+
+    <!-- Pinned Order Context -->
+    <div class="bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="%BASE%img/be871ad6.webp" alt="Apple iPhone 15 Pro" class="w-10 h-10 rounded object-cover border border-outline-variant shrink-0">
+        <div class="flex flex-col">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">iPhone 15 Pro • В постамате</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Постамат № 14 до 30.11</span>
+        </div>
+      </div>
+      <a href="#order-detail" class="text-secondary font-label text-label-md shrink-0" data-design-text-token="label-md">QR-код</a>
+    </div>
+
+    <!-- Messages Feed -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="self-center px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">
+        Сегодня, 13:10
+      </div>
+
+      <!-- Operator Message -->
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs max-w-xs">
+        <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+          Здравствуйте, Айдар! Вижу заказ № SM-849201. Чем могу помочь?
+        </p>
+        <span class="font-label text-label-md text-on-surface-variant tabular-nums self-end" data-design-text-token="label-md">13:10</span>
+      </div>
+
+      <!-- User Message -->
+      <div class="bg-gradient-to-r from-primary to-secondary text-on-primary rounded-md p-gutter-md flex flex-col gap-gutter-xs max-w-xs self-end">
+        <p class="font-body text-body-md text-on-primary text-pretty" data-design-text-token="body-md">
+          Можно ли продлить хранение заказа в постамате ещё на 2 дня?
+        </p>
+        <span class="font-label text-label-md text-on-primary/90 tabular-nums self-end" data-design-text-token="label-md">13:11</span>
+      </div>
+
+      <!-- Operator Reply with Action -->
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm max-w-xs">
+        <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+          Да, ячейка № 08 сейчас забронирована до 30 ноября. Вы можете продлить срок бесплатно прямо здесь:
+        </p>
+        <button type="button" class="w-full py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+          Продлить хранение +2 дня
+        </button>
+        <span class="font-label text-label-md text-on-surface-variant tabular-nums self-end" data-design-text-token="label-md">13:12</span>
+      </div>
+
+      <!-- Quick Reply Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pt-gutter-xs">
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline text-on-surface font-body text-body-sm" data-design-text-token="body-sm">QR-код</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Рассрочка</button>
+        <button type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline text-on-surface font-body text-body-sm" data-design-text-token="body-sm">Возврат</button>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom Composer -->
+    <footer class="sticky bottom-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-sm">
+      <form class="flex items-center gap-gutter-sm">
+        <button type="button" class="w-10 h-10 rounded bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0" aria-label="Прикрепить файл">
+          <span class="material-symbols-outlined text-title-md">attach_file</span>
+        </button>
+        <input type="text" aria-label="Сообщение в поддержку" placeholder="Напишите сообщение..." class="flex-1 rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+        <button type="submit" class="w-10 h-10 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center shrink-0" aria-label="Отправить">
+          <span class="material-symbols-outlined text-title-md">send</span>
+        </button>
+      </form>
+    </footer>
+
+  </div>

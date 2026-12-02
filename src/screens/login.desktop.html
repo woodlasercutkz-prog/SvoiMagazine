@@ -1,0 +1,122 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Minimal Auth Header -->
+    <header class="bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+          <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+        </a>
+        <div class="flex items-center gap-gutter-lg">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">ҚАЗ / РУС</span>
+          <a href="#home" class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md">arrow_back</span>
+            <span>Вернуться в магазин</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Centered Auth Card -->
+    <main class="flex-1 flex items-center justify-center px-gutter-xl py-section">
+      <div class="w-full max-w-md bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Brand & Heading -->
+        <div class="flex flex-col gap-gutter-xs text-center">
+          <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Вход в Свой магазин</h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Покупайте в рассрочку 0-0-12, отслеживайте заказы и копите бонусы
+          </p>
+        </div>
+
+        <!-- Mode Switcher -->
+        <div class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded bg-surface-container">
+          <button type="button" data-auth-tab="login" class="py-gutter-sm px-gutter-md rounded bg-surface-container-lowest text-on-surface font-label text-label-lg border border-outline-variant transition-colors duration-state-change" data-design-text-token="label-lg">
+            Вход
+          </button>
+          <button type="button" data-auth-tab="register" class="py-gutter-sm px-gutter-md rounded text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">
+            Регистрация
+          </button>
+        </div>
+
+        <!-- Step 1: Phone Input Form -->
+        <form id="auth-phone-step" class="flex flex-col gap-gutter-lg">
+          <div id="register-name-field" class="hidden flex flex-col gap-gutter-xs">
+            <label for="desktop-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Имя и фамилия</label>
+            <input id="desktop-name" type="text" placeholder="Например, Айдар Нурланов" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="desktop-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Номер телефона</label>
+            <div class="flex items-center rounded border border-outline bg-surface-container-lowest focus-within:border-secondary focus-within:ring-1 focus-within:ring-secondary overflow-hidden">
+              <span class="px-gutter-md py-gutter-sm bg-surface-container-low border-r border-outline-variant font-label text-label-lg text-on-surface tabular-nums shrink-0" data-design-text-token="label-lg">+7</span>
+              <input id="desktop-phone" type="tel" inputmode="numeric" value="(708) 124-18-53" placeholder="(700) 000-00-00" class="flex-1 min-w-0 border-0 bg-transparent px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums placeholder:text-on-surface-variant focus:ring-0">
+            </div>
+          </div>
+
+          <label id="register-consent" class="hidden flex items-center gap-gutter-sm cursor-pointer">
+            <input type="checkbox" checked class="rounded border-outline text-secondary focus:ring-secondary">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Соглашаюсь с условиями сервиса и обработкой данных
+            </span>
+          </label>
+
+          <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Текст для активации профиля</span>
+              <button id="copy-msg-btn" type="button" class="font-label text-label-md text-secondary hover:underline shrink-0" data-design-text-token="label-md">Скопировать</button>
+            </div>
+            <p id="activation-msg-text" class="font-mono text-mono-sm text-on-surface bg-surface-container-lowest rounded border border-outline-variant p-gutter-sm text-pretty" data-design-text-token="mono-sm">
+              Прошу активировать мой профиль в приложении! Мой номер 7708 124 18 53.
+            </p>
+            <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Отправьте сообщение в WhatsApp +7 708 124 18 53. Продавец и разработчик сгенерируют 6-значный код в 2FA и отправят на ваш номер.
+            </span>
+          </div>
+
+          <button id="send-code-btn" type="button" class="w-full py-gutter-md px-gutter-xl rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+            Перейти к вводу 6-значного кода
+          </button>
+        </form>
+
+        <!-- Step 2: 6-digit 2FA Code Verification (Hidden initially) -->
+        <form id="auth-otp-step" class="hidden flex flex-col gap-gutter-lg">
+          <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Код 2FA отправлен на номер</span>
+              <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">+7 (708) 124-18-53</span>
+            </div>
+            <button id="change-phone-btn" type="button" class="font-label text-label-md text-secondary hover:underline shrink-0" data-design-text-token="label-md">Изменить</button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="desktop-otp" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">6-значный код авторизации (2FA)</label>
+            <input id="desktop-otp" type="text" inputmode="numeric" maxlength="6" placeholder="• • • • • •" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-md text-center font-headline text-headline-md text-on-surface tracking-widest tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Сгенерирован в 2FA у продавца и разработчика</span>
+          </div>
+
+          <button type="submit" class="w-full py-gutter-md px-gutter-xl rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+            Активировать и войти
+          </button>
+
+          <div class="text-center">
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Запросить новый код через 00:45</span>
+          </div>
+        </form>
+
+        <!-- Benefits & Support Footer inside Card -->
+        <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-primary shrink-0">verified_user</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Авторизация по 6-значному 2FA-коду от продавца и разработчика</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary shrink-0">support_agent</span>
+            <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>

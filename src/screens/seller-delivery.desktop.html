@@ -1,0 +1,196 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+        <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+        <span>/</span>
+        <span class="text-on-surface" data-design-text-token="body-sm">Доставка, тарифы и самовывоз</span>
+      </nav>
+
+      <!-- Gradient Delivery Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">СПОСОБЫ ДОСТАВКИ</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">4 активных</h1>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Постаматы, курьер, регионы, самовывоз</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">БЕСПЛАТНО КУРЬЕРОМ ОТ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">50 000 ₸</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">По городу Алматы</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ПУНКТЫ САМОВЫВОЗА</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">2 точки</span>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Выдача заказов за 2 часа</span>
+        </div>
+      </section>
+
+      <!-- Main Grid: Delivery Tariffs + Pickup Points -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-start">
+
+        <!-- Left 2 Columns: Delivery Methods & Tariffs -->
+        <section class="lg:col-span-2 flex flex-col gap-gutter-lg">
+
+          <!-- Method 1: Postamats -->
+          <article class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-10 h-10 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md">inventory_2</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Постаматы «Свой магазин»</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Более 180 постаматов по Казахстану • Срок 1–2 дня</span>
+                </div>
+              </div>
+              <label class="inline-flex items-center gap-gutter-sm font-label text-label-md text-success">
+                <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="label-md">Включено</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md border-t border-outline-variant pt-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="post-tariff" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Базовый тариф, ₸</label>
+                <input id="post-tariff" type="text" value="790 ₸" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="post-free" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Бесплатно от суммы, ₸</label>
+                <input id="post-free" type="text" value="15 000 ₸" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+              </div>
+            </div>
+          </article>
+
+          <!-- Method 2: City Courier -->
+          <article class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md">local_shipping</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Курьерская доставка по Алматы</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">До двери на следующий день • Окно 10:00–20:00</span>
+                </div>
+              </div>
+              <label class="inline-flex items-center gap-gutter-sm font-label text-label-md text-success">
+                <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="label-md">Включено</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md border-t border-outline-variant pt-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="courier-base" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Стандарт, ₸</label>
+                <input id="courier-base" type="text" value="1 500 ₸" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="courier-express" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Экспресс (3 ч), ₸</label>
+                <input id="courier-express" type="text" value="2 500 ₸" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="courier-free" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Бесплатно от, ₸</label>
+                <input id="courier-free" type="text" value="50 000 ₸" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums">
+              </div>
+            </div>
+          </article>
+
+          <!-- Method 3: Intercity -->
+          <article class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-10 h-10 rounded bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md">public</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Доставка по Казахстану</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Астана, Шымкент, Караганда, Атырау • Срок 2–4 дня</span>
+                </div>
+              </div>
+              <label class="inline-flex items-center gap-gutter-sm font-label text-label-md text-success">
+                <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="label-md">Включено</span>
+              </label>
+            </div>
+          </article>
+
+          <div class="flex justify-end">
+            <button type="button" class="px-gutter-xl py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+              Сохранить тарифы доставки
+            </button>
+          </div>
+
+        </section>
+
+        <!-- Right Column: Pickup Points -->
+        <aside class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Пункты самовывоза</h2>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Склад на Тимирязева</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">г. Алматы, ул. Тимирязева, 42</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Пн–Вс: 10:00–20:00 • Готовность: 2 ч</span>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТРЦ Dostyk Plaza</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">г. Алматы, пр. Достык, 111, 2 этаж</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Пн–Вс: 10:00–22:00 • Готовность: 2 ч</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Добавить пункт выдачи</span>
+            <input type="text" aria-label="Адрес пункта самовывоза" placeholder="Адрес, например: пр. Абая, 55" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface placeholder:text-on-surface-variant">
+            <input type="text" aria-label="График работы" value="Пн–Вс 10:00–20:00" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface tabular-nums">
+            <button type="button" class="w-full py-gutter-sm px-gutter-lg rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Добавить точку
+            </button>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

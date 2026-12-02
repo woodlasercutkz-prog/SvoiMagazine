@@ -1,0 +1,177 @@
+{
+ "home": {
+  "title": "Главная",
+  "desktop": true,
+  "mobile": true
+ },
+ "orders": {
+  "title": "Профиль и заказы",
+  "mobile": true,
+  "desktop": true
+ },
+ "order-detail": {
+  "title": "Детали заказа",
+  "desktop": true,
+  "mobile": true
+ },
+ "favorites": {
+  "title": "Избранное",
+  "desktop": true,
+  "mobile": true
+ },
+ "addresses": {
+  "title": "Адреса и постаматы",
+  "desktop": true,
+  "mobile": true
+ },
+ "cards": {
+  "title": "Способы оплаты и бонусы",
+  "desktop": true,
+  "mobile": true
+ },
+ "notifications": {
+  "title": "Уведомления и акции",
+  "desktop": true,
+  "mobile": true
+ },
+ "catalog": {
+  "title": "Каталог",
+  "desktop": true,
+  "mobile": true
+ },
+ "chat": {
+  "title": "Чат с поддержкой",
+  "desktop": true,
+  "mobile": true
+ },
+ "returns": {
+  "title": "Оформление возврата",
+  "desktop": true,
+  "mobile": true
+ },
+ "reviews": {
+  "title": "Отзывы о товаре",
+  "desktop": true,
+  "mobile": true
+ },
+ "review": {
+  "title": "Написать отзыв",
+  "desktop": true,
+  "mobile": true
+ },
+ "compare": {
+  "title": "Сравнение товаров",
+  "desktop": true,
+  "mobile": true
+ },
+ "product": {
+  "title": "Карточка товара",
+  "desktop": true,
+  "mobile": true
+ },
+ "gift": {
+  "title": "Подарочная карта",
+  "desktop": true,
+  "mobile": true
+ },
+ "bonus-history": {
+  "title": "История бонусов и кешбэка",
+  "desktop": true,
+  "mobile": true
+ },
+ "installments": {
+  "title": "График рассрочки",
+  "desktop": true,
+  "mobile": true
+ },
+ "login": {
+  "title": "Вход и регистрация",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-cabinet": {
+  "title": "Кабинет продавца",
+  "desktop": true,
+  "mobile": true
+ },
+ "cart": {
+  "title": "Корзина и оформление",
+  "desktop": true,
+  "mobile": true
+ },
+ "add-product": {
+  "title": "Добавить товар",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-catalog": {
+  "title": "Каталог и остатки продавца",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-analytics": {
+  "title": "Аналитика и выплаты продавца",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-settings": {
+  "title": "Настройки магазина и реквизиты",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-reviews": {
+  "title": "Модерация и ответы на отзывы",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-returns": {
+  "title": "Возвраты и споры продавца",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-promos": {
+  "title": "Акции и промокоды продавца",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-logistics": {
+  "title": "Логистика и печать накладных",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-staff": {
+  "title": "Сотрудники и роли доступа",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-delivery": {
+  "title": "Доставка, тарифы и самовывоз",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-finance": {
+  "title": "Финансовая отчётность и акты сверки",
+  "desktop": true,
+  "mobile": true
+ },
+ "seller-api": {
+  "title": "API, вебхуки и 2FA для разработчика",
+  "desktop": true,
+  "mobile": true
+ },
+ "help": {
+  "title": "Помощь и FAQ",
+  "desktop": true,
+  "mobile": true
+ },
+ "return-status": {
+  "title": "Статус возврата и QR-код",
+  "desktop": true,
+  "mobile": true
+ },
+ "storefront": {
+  "title": "Витрина продавца",
+  "desktop": true,
+  "mobile": true
+ }
+}

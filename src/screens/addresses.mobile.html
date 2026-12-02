@@ -1,0 +1,85 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="#profile" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Адреса и постаматы</h1>
+      </a>
+      <button type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-secondary">
+        <span class="material-symbols-outlined text-title-md">map</span>
+        <span data-design-text-token="label-md">Карта</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Постаматы (2)</button>
+        <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Адреса (2)</button>
+      </div>
+
+      <!-- Favorite Postomats -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Любимые постаматы</h2>
+
+        <!-- Primary Postomat -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border-2 border-secondary p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Постамат № 42</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">Основной</span>
+          </div>
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">пр. Абая, 109 (ТЦ Алматы)</span>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">09:00–22:00 • 12 ячеек</span>
+            <span class="material-symbols-outlined text-title-md text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+          </div>
+        </article>
+
+        <!-- Secondary Postomat -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Постамат № 18</span>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">1.4 км</span>
+          </div>
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">ул. Тимирязева, 42 (БЦ Атакент)</span>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">08:00–23:00 • 8 ячеек</span>
+            <button type="button" class="font-label text-label-md text-secondary" data-design-text-token="label-md">Выбрать основным</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Courier Addresses -->
+      <section class="flex flex-col gap-gutter-md pb-section">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Адреса доставки</h2>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Дом</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">По умолчанию</span>
+          </div>
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">ул. Сатпаева, 29, кв. 44</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Подъезд 2, этаж 5, домофон 44</span>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Офис</span>
+          <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">пр. Аль-Фараби, 77/7, офис 310</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">БЦ Esentai Tower</span>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <footer class="sticky bottom-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Добавить адрес или постамат</span>
+      </button>
+    </footer>
+
+  </div>

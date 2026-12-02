@@ -1,0 +1,221 @@
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Seller Cabinet Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-gradient-to-r from-primary to-secondary text-on-primary flex items-center justify-center font-display text-headline-sm" data-design-text-token="headline-sm">С</span>
+            <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Свой магазин</span>
+          </a>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Кабинет продавца</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-secondary">store</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ТОО «ТехноДом Алматы»</span>
+          </div>
+          <a href="#seller-cabinet" class="font-body text-body-sm text-secondary hover:underline" data-design-text-token="body-sm">К списку заказов</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex flex-wrap items-center gap-gutter-xs font-body text-body-sm text-on-surface-variant" aria-label="Хлебные крошки">
+        <a href="#seller-cabinet" class="hover:text-secondary" data-design-text-token="body-sm">Кабинет продавца</a>
+        <span>/</span>
+        <span class="text-on-surface" data-design-text-token="body-sm">Сотрудники и роли доступа</span>
+      </nav>
+
+      <!-- Gradient Team Summary Banner -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">СОТРУДНИКИ МАГАЗИНА</span>
+          <h1 class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">4</h1>
+          <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">Активны: 3 • Ожидает входа: 1</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">РОЛИ В КОМАНДЕ</span>
+          <span class="font-display text-display-lg text-on-primary tabular-nums" data-design-text-token="display-lg">3 роли</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Менеджеры, сборщики, бухгалтер</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">ЗАЩИТА ДОСТУПА</span>
+          <span class="font-display text-display-lg text-on-primary" data-design-text-token="display-lg">2FA</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Обязательное подтверждение по коду</span>
+        </div>
+      </section>
+
+      <!-- Main Grid: Staff List + Invite Form -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-start">
+
+        <!-- Left 2 Columns: Filter Pills & Staff Cards -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-lg">
+
+          <!-- Filter Pills -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" id="team-filters">
+            <button type="button" data-role="all" class="team-filter-btn px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (4)</button>
+            <button type="button" data-role="manager" class="team-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Менеджеры (2)</button>
+            <button type="button" data-role="picker" class="team-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Сборщики (1)</button>
+            <button type="button" data-role="accountant" class="team-filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Бухгалтер (1)</button>
+          </div>
+
+          <!-- Staff Cards -->
+          <section class="flex flex-col gap-gutter-md" id="team-list">
+
+            <!-- Member 1: Manager -->
+            <article data-role="manager" class="team-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline text-headline-sm shrink-0" data-design-text-token="headline-sm">АН</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Алия Нуртазина</span>
+                      <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Менеджер</span>
+                    </div>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">+7 701 482 19 30 • Вход: сегодня, 11:20</span>
+                  </div>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Права: заказы, каталог, отзывы, акции и возвраты</span>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-md">
+                  Настроить права
+                </button>
+              </div>
+            </article>
+
+            <!-- Member 2: Picker -->
+            <article data-role="picker" class="team-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline text-headline-sm shrink-0" data-design-text-token="headline-sm">РК</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Руслан Кайратов</span>
+                      <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Сборщик</span>
+                    </div>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">+7 705 913 44 12 • Вход: сегодня, 09:05</span>
+                  </div>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Права: сборка заказов, печать этикеток и накладных ТТН</span>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-md">
+                  Настроить права
+                </button>
+              </div>
+            </article>
+
+            <!-- Member 3: Accountant -->
+            <article data-role="accountant" class="team-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-12 h-12 rounded-full bg-surface-container text-on-surface flex items-center justify-center font-headline text-headline-sm shrink-0" data-design-text-token="headline-sm">СК</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Светлана Ким</span>
+                      <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Бухгалтер</span>
+                    </div>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">+7 777 320 55 81 • Вход: 28.11.2026</span>
+                  </div>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Права: аналитика продаж, выплаты, акты сверки и реквизиты</span>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change" data-design-text-token="label-md">
+                  Настроить права
+                </button>
+              </div>
+            </article>
+
+            <!-- Member 4: Invited Manager -->
+            <article data-role="manager" class="team-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-12 h-12 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-headline text-headline-sm shrink-0" data-design-text-token="headline-sm">ДС</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Дамир Сериков</span>
+                      <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Менеджер</span>
+                    </div>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">+7 702 640 11 09 • Приглашение отправлено 29.11.2026</span>
+                  </div>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-warning font-label text-label-md" data-design-text-token="label-md">Ожидает входа</span>
+              </div>
+            </article>
+
+          </section>
+        </div>
+
+        <!-- Right Column: Invite Staff Form -->
+        <aside class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Добавить сотрудника</h2>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="staff-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Имя и фамилия</label>
+              <input id="staff-name" type="text" placeholder="Например: Арман Бекетов" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="staff-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Номер телефона</label>
+              <input id="staff-phone" type="tel" value="+7 708 " class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="staff-role" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Роль сотрудника</label>
+              <select id="staff-role" class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+                <option>Менеджер магазина</option>
+                <option>Сборщик склада</option>
+                <option>Бухгалтер</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm border-t border-outline-variant pt-gutter-md">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Права доступа</span>
+              <label class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="body-sm">Обработка заказов и возвратов</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="body-sm">Каталог, цены и остатки</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                <input type="checkbox" class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="body-sm">Выплаты и банковские реквизиты</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                <input type="checkbox" class="w-4 h-4 rounded border-outline text-secondary focus:ring-secondary">
+                <span data-design-text-token="body-sm">Генерация 2FA-кодов активации</span>
+              </label>
+            </div>
+
+            <button type="button" class="w-full py-gutter-sm px-gutter-lg rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change" data-design-text-token="label-lg">
+              Отправить приглашение
+            </button>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Свой магазин • Партнёрский портал</span>
+        <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Напишите в техподдержку на WhatsApp +7 708 124 18 53</span>
+      </div>
+    </footer>
+
+  </div>

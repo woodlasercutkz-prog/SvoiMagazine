@@ -1,0 +1,126 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#order-detail" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Возврат или обмен</h1>
+      </a>
+      <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">SM-849201</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Mode Switcher -->
+      <section class="grid grid-cols-2 gap-gutter-sm bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xs" aria-label="Тип заявки">
+        <button id="m-mode-return" type="button" onclick="setMobileMode(&#39;return&#39;)" class="py-gutter-sm rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md" data-design-text-token="label-md">Возврат денег</button>
+        <button id="m-mode-exchange" type="button" onclick="setMobileMode(&#39;exchange&#39;)" class="py-gutter-sm rounded text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Обмен товара</button>
+      </section>
+
+      <!-- Selected Item -->
+      <section class="bg-surface-container-lowest rounded-md border-2 border-secondary p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <input type="checkbox" checked aria-label="Выбрать товар для возврата или обмена" class="w-5 h-5 rounded border-outline text-secondary shrink-0">
+          <img src="%BASE%img/cbe2a79e.webp" alt="Фен Dyson Supersonic HD07" class="w-14 h-14 rounded object-cover border border-outline-variant shrink-0">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+            <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">239 900 ₸</span>
+          </div>
+        </div>
+
+        <div id="m-exchange-options" class="hidden pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">На что обменять:</span>
+          <label class="rounded border border-secondary bg-secondary-container/30 p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="m-exchange-variant" checked class="w-4 h-4 text-secondary">
+              <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Берлинская лазурь / медный</span>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">0 ₸</span>
+          </label>
+          <label class="rounded border border-outline-variant p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="m-exchange-variant" class="w-4 h-4 text-secondary">
+              <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Фуксия / никель</span>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">0 ₸</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Return / Exchange Reason -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 id="m-reason-heading" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Причина возврата</h2>
+        <div class="flex flex-col gap-gutter-sm">
+          <label class="rounded border border-secondary bg-secondary-container/30 p-gutter-md flex items-center gap-gutter-sm">
+            <input type="radio" name="reason-mobile" checked class="w-4 h-4 text-secondary">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Не подошёл цвет или модель</span>
+          </label>
+          <label class="rounded border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+            <input type="radio" name="reason-mobile" class="w-4 h-4 text-secondary">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Товар повреждён или дефект</span>
+          </label>
+          <label class="rounded border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+            <input type="radio" name="reason-mobile" class="w-4 h-4 text-secondary">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Передумал(а) покупать</span>
+          </label>
+        </div>
+
+        <textarea rows="2" aria-label="Комментарий к заявке" placeholder="Комментарий (необязательно)..." class="w-full rounded border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant"></textarea>
+
+        <button type="button" class="w-full py-gutter-sm rounded border border-dashed border-outline bg-surface-container-low inline-flex items-center justify-center gap-gutter-xs font-label text-label-lg text-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+          <span data-design-text-token="label-lg">Прикрепить фото</span>
+        </button>
+      </section>
+
+      <!-- Return Method -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Куда сдать товар</h2>
+        <div class="flex flex-col gap-gutter-sm">
+          <label class="rounded border-2 border-secondary bg-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="method-mobile" checked class="w-4 h-4 text-secondary">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Постамат № 14</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">пр. Абая, 109 • По QR-коду</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">0 ₸</span>
+          </label>
+
+          <label class="rounded border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="method-mobile" class="w-4 h-4 text-secondary">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Пункт продавца</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ТЦ Dostyk Plaza • 10:00–22:00</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0" data-design-text-token="label-md">0 ₸</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Refund / Exchange Info -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="m-summary-left" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">На карту •• 4812</span>
+          <span id="m-summary-right" class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">1–3 раб. дня</span>
+        </div>
+        <div class="flex items-baseline justify-between gap-gutter-sm pt-gutter-xs">
+          <span id="m-total-label" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">К возврату</span>
+          <span id="m-total-val" class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">239 900 ₸</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md mt-auto">
+      <button id="m-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg">
+        <span data-design-text-token="label-lg">Оформить возврат • 239 900 ₸</span>
+      </button>
+    </footer>
+
+  </div>

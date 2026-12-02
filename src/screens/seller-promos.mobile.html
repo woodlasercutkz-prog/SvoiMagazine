@@ -1,0 +1,84 @@
+<div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Back Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#seller-cabinet" class="inline-flex items-center gap-gutter-xs text-on-surface" aria-label="Назад">
+        <span class="material-symbols-outlined text-headline-md">arrow_back</span>
+        <h1 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Акции и промокоды</h1>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-section flex flex-col gap-gutter-lg">
+
+      <!-- Gradient Summary -->
+      <section class="rounded-lg bg-gradient-to-r from-primary to-secondary text-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md tabular-nums">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">АКТИВНЫЕ АКЦИИ</span>
+          <span class="font-display text-display-lg-mobile text-on-primary" data-design-text-token="display-lg-mobile">4 кампании</span>
+        </div>
+        <div class="flex flex-col items-end gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">+28% к продажам</span>
+          <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">184 активации</span>
+        </div>
+      </section>
+
+      <!-- Quick Create Promo Card -->
+      <section class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Новый промокод</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <input type="text" aria-label="Код" value="WINTER2026" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface">
+          <input type="text" aria-label="Скидка" value="15%" class="w-full rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface tabular-nums">
+        </div>
+        <button type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+          Запустить промокод
+        </button>
+      </section>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto" id="m-promo-filters">
+        <button type="button" data-filter="all" class="m-promo-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-primary to-secondary text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">Все (4)</button>
+        <button type="button" data-filter="code" class="m-promo-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Промокоды (2)</button>
+        <button type="button" data-filter="discount" class="m-promo-filter-btn shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Скидки (1)</button>
+      </div>
+
+      <!-- Campaign Cards -->
+      <section class="flex flex-col gap-gutter-md" id="m-promo-list">
+
+        <article data-kind="code" class="m-promo-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">TEHNO10</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активен</span>
+          </div>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Скидка 10% на аксессуары</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">До 15.12.2026 • 142 / 300 активаций</span>
+        </article>
+
+        <article data-kind="discount" class="m-promo-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">СКИДКА −11%</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-success font-label text-label-md" data-design-text-token="label-md">Активна</span>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <img src="%BASE%img/cbe2a79e.webp" alt="Фен Dyson Supersonic HD07" class="w-12 h-12 rounded object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Фен Dyson Supersonic HD07</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">239 900 ₸ вместо 269 900 ₸</span>
+            </div>
+          </div>
+        </article>
+
+        <article data-kind="code" class="m-promo-card bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-sm" data-design-text-token="mono-sm">COFFEE5000</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-warning font-label text-label-md" data-design-text-token="label-md">Запланирован</span>
+          </div>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Скидка 5 000 ₸ на кофемашины</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Старт 01.12.2026 • Лимит 100 шт.</span>
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>
