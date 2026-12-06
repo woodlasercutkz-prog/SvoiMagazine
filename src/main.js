@@ -51,7 +51,7 @@ document.addEventListener('click', (e) => {
   if (!a) return;
   const key = a.getAttribute('href').slice(1).replace(/^\//, '');
   if (key === 'back') { e.preventDefault(); history.back(); return; }
-  if (screens[key] || key === 'screens') { e.preventDefault(); location.hash = `#/${key}`; return; }
+  if (screens[key.split('?')[0]] || key === 'screens') { e.preventDefault(); location.hash = `#/${key}`; return; }
   e.preventDefault();
   location.hash = `#/${ALIAS[key] || 'home'}`;
 });

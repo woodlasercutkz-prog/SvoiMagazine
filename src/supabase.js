@@ -24,11 +24,12 @@ export async function toggleFavorite(productId) {
 }
 
 export async function counts() {
-  const [c, f] = await Promise.all([
+  const [c, f, o] = await Promise.all([
     supabase.from('cart_items').select('qty'),
-    supabase.from('favorites').select('product_id', { count: 'exact', head: true })
+    supabase.from('favorites').select('product_id', { count: 'exact', head: true }),
+    supabase.from('orders').select('id', { count: 'exact', head: true })
   ]);
-  return { cart: (c.data ?? []).reduce((s, r) => s + r.qty, 0), fav: f.count ?? 0 };
+  return { cart: (c.data ?? []).reduce((s, r) => s + r.qty, 0), fav: f.count ?? 0, orders: o.count ?? 0 };
 }
 
 export const createOrder = (address, payment) => supabase.rpc('create_order_from_cart', { p_address: address ?? null, p_payment: payment ?? 'card' });
